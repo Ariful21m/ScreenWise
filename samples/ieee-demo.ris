@@ -1,0 +1,160 @@
+TY  - JOUR
+TI  - Early diagnosis of Alzheimer's disease using a hybrid conolution-transformer network on structural MRI
+AU  - Petrov, K.
+AU  - Ali, N.
+PY  - 2024
+JO  - Demo Journal of Computational Pathology
+AB  - Background: Early detection of Alzheimer's disease improves outcomes, but expert review of structural MRI is limited. Methods: We trained a vision transformer on 17023 structural MRI from 7 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.95 for early Alzheimer's disease, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of Alzheimer's disease.
+KW  - vision transformer
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - A survey of deep learning for brain tumours: a narative review
+AU  - Larsen, R.
+AU  - Hossain, R.
+AU  - Silva, T.
+AU  - Kim, J.
+AU  - Okafor, R.
+AU  - Rahman, J.
+PY  - 2024
+JO  - Sample Reports in Radiology AI
+AB  - This narrative review summarises deep learning methods for brain tumours published over the last decade and discusses open challenges.
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Vision transformer for early detection of knee ostoarthritis from knee radiographs: a multicentre study
+AU  - Tanaka, H.
+AU  - Weber, M.
+AU  - Larsen, H.
+AU  - Fischer, F.
+AU  - Novak, A.
+PY  - 2026
+JO  - Illustrative Ophthalmology Letters
+AB  - Background: Early detection of knee osteoarthritis improves outcomes, but expert review of knee radiographs is limited. Methods: We trained a vision transformer on 10218 knee radiographs from 4 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.95 for early knee osteoarthritis, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of knee osteoarthritis.
+KW  - vision transformer
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - EARLY DIAGNOSIS OF BRAIN TUMOURS USING A HYBRID CONVOLUTION-TRANSFORMER NETWORK ON MULTI-PARAMETRIC MRI.
+AU  - Nguyen, M.
+AU  - Rahman, R.
+AU  - Chen, R.
+AU  - Iyer, F.
+AU  - Silva, H.
+AU  - Kim, F.
+PY  - 2026
+JO  - Sample Reports in Radiology AI
+AB  - Background: Early detection of brain tumours improves outcomes, but expert review of multi-parametric MRI is limited. Methods: We trained a vision transformer on 14408 multi-parametric MRI from 7 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.94 for early brain tumours, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of brain tumours.
+KW  - vision transformer
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Self-supervised vision transformer pretraining improves early lung nodules screening on low-dose CT
+AU  - Novak, A.
+AU  - Mensah, R.
+AU  - Nguyen, T.
+AU  - Garcia, T.
+AU  - Novak, T.
+PY  - 2023
+JO  - Illustrative Ophthalmology Letters
+DO  - 10.5555/screenwise.demo.017
+AB  - Background: Early detection of lung nodules improves outcomes, but expert review of low-dose CT is limited. Methods: We trained a vision transformer on 19857 low-dose CT from 5 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.89 for early lung nodules, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of lung nodules.
+KW  - vision transformer
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Vision transformer detection of lung nodules lesions in a murine model
+AU  - Okafor, R.
+AU  - Tanaka, N.
+PY  - 2024
+JO  - Illustrative Ophthalmology Letters
+DO  - 10.5555/screenwise.demo.020
+AB  - We trained a vision transformer to detect lung nodules lesions in imaging of genetically modified mice.
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Radiomics and random forests predict survival in advanced lung nodules
+AU  - Ali, T.
+AU  - Weber, B.
+AU  - Costa, A.
+AU  - Moreau, S.
+AU  - Iyer, A.
+AU  - Silva, T.
+PY  - 2021
+JO  - Sample Reports in Radiology AI
+DO  - 10.5555/screenwise.demo.019
+AB  - Using radiomic features from low-dose CT, random forests predicted overall survival in patients with advanced lung nodules.
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Swin transformer based detection of early-stage skin melanoma in dermoscopy images
+AU  - Novak, L.
+AU  - Silva, L.
+AU  - Hossain, K.
+AU  - Okafor, F.
+AU  - Moreau, L.
+PY  - 2025
+JO  - Example Transactions on Health Informatics
+DO  - 10.5555/screenwise.demo.022
+AB  - Background: Early detection of skin melanoma improves outcomes, but expert review of dermoscopy images is limited. Methods: We trained a vision transformer on 11093 dermoscopy images from 9 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.93 for early skin melanoma, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of skin melanoma.
+KW  - vision transformer
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - A survey of deep learning for Alzheimer's disease: a narrative review
+AU  - Silva, S.
+AU  - Silva, B.
+PY  - 2023
+JO  - Illustrative Ophthalmology Letters
+DO  - 10.5555/screenwise.demo.027
+AB  - This narrative review summarises deep learning methods for Alzheimer's disease published over the last decade and discusses open challenges.
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Radiomics and random forests predict survival in advanced tuberculosis
+AU  - Rahman, K.
+AU  - Costa, L.
+AU  - Iyer, N.
+AU  - Novak, A.
+AU  - Ali, H.
+PY  - 2023
+JO  - Journal of Fictional Medical Imaging
+DO  - 10.5555/screenwise.demo.031
+AB  - Using radiomic features from chest radiographs, random forests predicted overall survival in patients with advanced tuberculosis.
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Vision transformer for early detection of breast cancer from mammograms: a multicentre study
+AU  - Hossain, H.
+AU  - Mensah, K.
+AU  - Okafor, S.
+AU  - Silva, S.
+PY  - 2026
+JO  - Illustrative Ophthalmology Letters
+DO  - 10.5555/screenwise.demo.011
+AB  - Background: Early detection of breast cancer improves outcomes, but expert review of mammograms is limited. Methods: We trained a vision transformer on 19987 mammograms from 8 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.84 for early breast cancer, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of breast cancer.
+KW  - vision transformer
+KW  - deep learning
+ER  - 
+
+TY  - JOUR
+TI  - Convolutional neural network ensemble for glaucoma grading on optical coherence tomography
+AU  - Moreau, L.
+AU  - Moreau, S.
+AU  - Ali, R.
+PY  - 2022
+JO  - Illustrative Ophthalmology Letters
+DO  - 10.5555/screenwise.demo.009
+AB  - We propose an ensemble of convolutional neural networks to grade glaucoma severity from optical coherence tomography. The ensemble reached a kappa of 0.80 on a public dataset.
+KW  - deep learning
+ER  - 

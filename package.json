@@ -1,0 +1,15 @@
+{
+  "name": "screenwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private, browser-based screening for systematic reviews: import, deduplicate, screen with relevance ranking, and export a PRISMA 2020 flow diagram.",
+  "scripts": {
+    "test": "node --test tests/core.test.js",
+    "serve": "python -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Ariful Islam",
+  "license": "MIT"
+}

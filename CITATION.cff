@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use ScreenWise in a systematic review, please cite it as below."
+title: "ScreenWise: private, browser-based screening for systematic reviews"
+type: software
+authors:
+  - family-names: Islam
+    given-names: Ariful
+    affiliation: "International University of Business Agriculture and Technology (IUBAT)"
+    orcid: "https://orcid.org/0009-0003-0981-9522"
+version: 1.0.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/Ariful21m/ScreenWise"
+url: "https://ariful21m.github.io/ScreenWise/"
+keywords:
+  - systematic review
+  - PRISMA 2020
+  - evidence synthesis
+  - deduplication
+  - active learning
+  - open science

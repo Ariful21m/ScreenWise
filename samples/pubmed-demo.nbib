@@ -1,0 +1,317 @@
+PMID- demo-001
+TI  - Attention maps of vision transformers localise early signs of breast cancer in mammograms
+AB  - Background: Early detection of breast cancer improves outcomes, but expert review of mammograms is limited. Methods: We trained a vision transformer on 8044 mammograms from 2 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.92 for early breast cancer, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of breast cancer.
+FAU - Kim, R.
+FAU - Fischer, N.
+FAU - Rahman, R.
+FAU - Mensah, F.
+DP  - 2024 Mar
+JT  - Example Transactions on Health Informatics
+LID - 10.5555/screenwise.demo.012 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-002
+TI  - Transformer language models for summarising knee osteoarthritis clinical notes
+AB  - We fine-tune a transformer language model to summarise free-text clinical notes of patients with knee osteoarthritis. Summaries were rated by clinicians for factual accuracy.
+FAU - Okafor, J.
+FAU - Moreau, H.
+FAU - Kim, S.
+FAU - Hossain, R.
+DP  - 2026 Mar
+JT  - Demo Journal of Computational Pathology
+LID - 10.5555/screenwise.demo.046 [doi]
+OT  - deep learning
+
+PMID- demo-003
+TI  - Early diagnosis of skin melanoma using a hybrid convolution-transformer network on dermoscopy images
+AB  - Background: Early detection of skin melanoma improves outcomes, but expert review of dermoscopy images is limited. Methods: We trained a vision transformer on 18223 dermoscopy images from 8 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.96 for early skin melanoma, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of skin melanoma.
+FAU - Kim, H.
+FAU - Iyer, R.
+FAU - Ali, T.
+FAU - Weber, T.
+FAU - Moreau, H.
+FAU - Ali, J.
+DP  - 2025 Mar
+JT  - Illustrative Ophthalmology Letters
+LID - 10.5555/screenwise.demo.021 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-004
+TI  - Early diagnosis of diabetic retinopathy using a hybrid convolution-transformer network on fundus photographs
+AB  - Background: Early detection of diabetic retinopathy improves outcomes, but expert review of fundus photographs is limited. Methods: We trained a vision transformer on 18359 fundus photographs from 3 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.89 for early diabetic retinopathy, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of diabetic retinopathy.
+FAU - Silva, R.
+FAU - Petrov, A.
+FAU - Kim, B.
+FAU - Kim, R.
+FAU - Haddad, B.
+DP  - 2024 Mar
+JT  - Demo Journal of Computational Pathology
+LID - 10.5555/screenwise.demo.002 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-005
+TI  - Transformer language models for summarising breast cancer clinical notes
+AB  - We fine-tune a transformer language model to summarise free-text clinical notes of patients with breast cancer. Summaries were rated by clinicians for factual accuracy.
+FAU - Kim, R.
+FAU - Haddad, L.
+FAU - Tanaka, B.
+FAU - Petrov, R.
+FAU - Petrov, H.
+DP  - 2021 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.013 [doi]
+OT  - deep learning
+
+PMID- demo-006
+TI  - Data-efficient image transformers for early COVID-19 pneumonia detection in low-resource clinics
+AB  - Background: Early detection of COVID-19 pneumonia improves outcomes, but expert review of chest CT is limited. Methods: We trained a vision transformer on 6775 chest CT from 6 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.88 for early COVID-19 pneumonia, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of COVID-19 pneumonia.
+FAU - Silva, S.
+FAU - Rahman, H.
+FAU - Larsen, J.
+FAU - Mensah, B.
+FAU - Petrov, L.
+DP  - 2023 Mar
+JT  - Sample Reports in Radiology AI
+LID - 10.5555/screenwise.demo.053 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-007
+TI  - Early diagnosis of knee osteoarthritis using a hybrid convolution-transformer network on knee radiographs
+AB  - Background: Early detection of knee osteoarthritis improves outcomes, but expert review of knee radiographs is limited. Methods: We trained a vision transformer on 8913 knee radiographs from 8 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.90 for early knee osteoarthritis, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of knee osteoarthritis.
+FAU - Ali, M.
+FAU - Ali, T.
+FAU - Nguyen, A.
+FAU - Nguyen, H.
+FAU - Moreau, B.
+DP  - 2026 Mar
+JT  - Illustrative Ophthalmology Letters
+LID - 10.5555/screenwise.demo.043 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-008
+TI  - A survey of deep learning for COVID-19 pneumonia: a narrative review
+AB  - This narrative review summarises deep learning methods for COVID-19 pneumonia published over the last decade and discusses open challenges.
+FAU - Kim, H.
+FAU - Okafor, A.
+FAU - Garcia, R.
+FAU - Fischer, M.
+FAU - Larsen, R.
+FAU - Chen, T.
+DP  - 2024 Mar
+JT  - Illustrative Ophthalmology Letters
+LID - 10.5555/screenwise.demo.056 [doi]
+OT  - deep learning
+
+PMID- demo-009
+TI  - Early diagnosis of COVID-19 pneumonia using a hybrid convolution-transformer network on chest CT
+AB  - Background: Early detection of COVID-19 pneumonia improves outcomes, but expert review of chest CT is limited. Methods: We trained a vision transformer on 1195 chest CT from 9 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.97 for early COVID-19 pneumonia, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of COVID-19 pneumonia.
+FAU - Larsen, H.
+FAU - Novak, L.
+FAU - Mensah, L.
+FAU - Tanaka, B.
+FAU - Tanaka, A.
+DP  - 2024 Mar
+JT  - Demo Journal of Computational Pathology
+LID - 10.5555/screenwise.demo.052 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-010
+TI  - Self-supervised vision transformer pretraining improves early diabetic retinopathy screening on fundus photographs
+AB  - Background: Early detection of diabetic retinopathy improves outcomes, but expert review of fundus photographs is limited. Methods: We trained a vision transformer on 13737 fundus photographs from 2 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.85 for early diabetic retinopathy, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of diabetic retinopathy.
+FAU - Ali, N.
+FAU - Chen, R.
+FAU - Costa, L.
+DP  - 2025 Mar
+JT  - Sample Reports in Radiology AI
+LID - 10.5555/screenwise.demo.001 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-011
+TI  - Attention maps of vision transformers localise early signs of cervical cancer in Pap smear cytology
+AB  - Background: Early detection of cervical cancer improves outcomes, but expert review of Pap smear cytology is limited. Methods: We trained a vision transformer on 13441 Pap smear cytology from 7 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.84 for early cervical cancer, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of cervical cancer.
+FAU - Kim, K.
+FAU - Haddad, A.
+FAU - Tanaka, L.
+FAU - Okafor, R.
+DP  - 2022 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.039 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-012
+TI  - Transformer language models for summarising glaucoma clinical notes
+AB  - We fine-tune a transformer language model to summarise free-text clinical notes of patients with glaucoma. Summaries were rated by clinicians for factual accuracy.
+FAU - Iyer, R.
+FAU - Iyer, S.
+DP  - 2023 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.010 [doi]
+OT  - deep learning
+
+PMID- demo-013
+TI  - Radiomics and random forests predict survival in advanced skin melanoma
+AB  - Using radiomic features from dermoscopy images, random forests predicted overall survival in patients with advanced skin melanoma.
+FAU - Weber, M.
+FAU - Moreau, M.
+FAU - Garcia, T.
+FAU - Petrov, K.
+FAU - Garcia, S.
+DP  - 2026 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.024 [doi]
+OT  - deep learning
+
+PMID- demo-014
+TI  - Radiomics and random forests predict survival in advanced brain tumours
+AB  - Using radiomic features from multi-parametric MRI, random forests predicted overall survival in patients with advanced brain tumours.
+FAU - Ali, J.
+FAU - Silva, H.
+FAU - Mensah, S.
+FAU - Weber, R.
+FAU - Petrov, A.
+FAU - Haddad, A.
+DP  - 2023 Mar
+JT  - Example Transactions on Health Informatics
+LID - 10.5555/screenwise.demo.051 [doi]
+OT  - deep learning
+
+PMID- demo-015
+TI  - Convolutional neural network ensemble for diabetic retinopathy grading on fundus photographs
+AB  - We propose an ensemble of convolutional neural networks to grade diabetic retinopathy severity from fundus photographs. The ensemble reached a kappa of 0.62 on a public dataset.
+FAU - Fischer, A.
+FAU - Okafor, S.
+FAU - Fischer, L.
+FAU - Novak, F.
+DP  - 2025 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.004 [doi]
+OT  - deep learning
+
+PMID- demo-016
+TI  - A survey of deep learning for skin melanoma: a narrative review
+AB  - This narrative review summarises deep learning methods for skin melanoma published over the last decade and discusses open challenges.
+FAU - Silva, M.
+FAU - Mensah, M.
+FAU - Iyer, M.
+FAU - Hossain, S.
+DP  - 2021 Mar
+JT  - Example Transactions on Health Informatics
+LID - 10.5555/screenwise.demo.023 [doi]
+OT  - deep learning
+
+PMID- demo-017
+TI  - A survey of deep learning for knee osteoarthritis: a narrative review
+AB  - This narrative review summarises deep learning methods for knee osteoarthritis published over the last decade and discusses open challenges.
+FAU - Mensah, B.
+FAU - Petrov, R.
+FAU - Costa, A.
+DP  - 2021 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.044 [doi]
+OT  - deep learning
+
+PMID- demo-018
+TI  - Convolutional neural network ensemble for Alzheimer's disease grading on structural MRI
+AB  - We propose an ensemble of convolutional neural networks to grade Alzheimer's disease severity from structural MRI. The ensemble reached a kappa of 0.73 on a public dataset.
+FAU - Haddad, J.
+FAU - Novak, L.
+DP  - 2023 Mar
+JT  - Sample Reports in Radiology AI
+LID - 10.5555/screenwise.demo.028 [doi]
+OT  - deep learning
+
+PMID- demo-019
+TI  - Swin transformer based detection of early-stage glaucoma in optical coherence tomography
+AB  - Background: Early detection of glaucoma improves outcomes, but expert review of optical coherence tomography is limited. Methods: We trained a vision transformer on 8686 optical coherence tomography from 3 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.92 for early glaucoma, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of glaucoma.
+FAU - Weber, H.
+FAU - Haddad, T.
+FAU - Rahman, S.
+FAU - Ali, K.
+DP  - 2026 Mar
+JT  - Sample Reports in Radiology AI
+LID - 10.5555/screenwise.demo.006 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-020
+TI  - Radiomics and random forests predict survival in advanced diabetic retinopathy
+AB  - Using radiomic features from fundus photographs, random forests predicted overall survival in patients with advanced diabetic retinopathy.
+FAU - Silva, A.
+FAU - Nguyen, M.
+DP  - 2023 Mar
+JT  - Illustrative Ophthalmology Letters
+LID - 10.5555/screenwise.demo.003 [doi]
+OT  - deep learning
+
+PMID- demo-021
+TI  - Self-supervised vision transformer pretraining improves early tuberculosis screening on chest radiographs
+AB  - Background: Early detection of tuberculosis improves outcomes, but expert review of chest radiographs is limited. Methods: We trained a vision transformer on 2084 chest radiographs from 3 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.96 for early tuberculosis, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of tuberculosis.
+FAU - Okafor, J.
+FAU - Rahman, F.
+FAU - Okafor, J.
+FAU - Okafor, N.
+FAU - Moreau, B.
+DP  - 2026 Mar
+JT  - Example Transactions on Health Informatics
+LID - 10.5555/screenwise.demo.030 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-022
+TI  - Vision transformer for early detection of glaucoma from optical coherence tomography: a multicentre study
+AB  - Background: Early detection of glaucoma improves outcomes, but expert review of optical coherence tomography is limited. Methods: We trained a vision transformer on 14710 optical coherence tomography from 2 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.97 for early glaucoma, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of glaucoma.
+FAU - Ali, J.
+FAU - Okafor, H.
+DP  - 2022 Mar
+JT  - Illustrative Ophthalmology Letters
+LID - 10.5555/screenwise.demo.007 [doi]
+OT  - vision transformer
+OT  - deep learning
+
+PMID- demo-023
+TI  - Transformer language models for summarising cervical cancer clinical notes
+AB  - We fine-tune a transformer language model to summarise free-text clinical notes of patients with cervical cancer. Summaries were rated by clinicians for factual accuracy.
+FAU - Chen, L.
+FAU - Rahman, J.
+FAU - Larsen, F.
+FAU - Moreau, B.
+FAU - Nguyen, T.
+FAU - Novak, F.
+DP  - 2022 Mar
+JT  - Demo Journal of Computational Pathology
+LID - 10.5555/screenwise.demo.041 [doi]
+OT  - deep learning
+
+PMID- demo-024
+TI  - Vision transformer detection of colorectal polyps lesions in a murine model
+AB  - We trained a vision transformer to detect colorectal polyps lesions in imaging of genetically modified mice.
+FAU - Silva, F.
+FAU - Garcia, F.
+FAU - Weber, T.
+FAU - Petrov, T.
+FAU - Larsen, H.
+DP  - 2024 Mar
+JT  - Example Transactions on Health Informatics
+LID - 10.5555/screenwise.demo.035 [doi]
+OT  - deep learning
+
+PMID- demo-025
+TI  - Swin transformer based detection of early-stage colorectal polyps in colonoscopy video
+AB  - Background: Early detection of colorectal polyps improves outcomes, but expert review of colonoscopy video is limited. Methods: We trained a vision transformer on 3866 colonoscopy video from 6 hospitals and evaluated early-stage cases. Results: The model achieved an AUROC of 0.91 for early colorectal polyps, outperforming a convolutional baseline. Attention maps highlighted clinically relevant regions. Conclusion: Transformer models can support early screening of colorectal polyps.
+FAU - Chen, A.
+FAU - Rahman, H.
+FAU - Ali, T.
+FAU - Kim, T.
+DP  - 2023 Mar
+JT  - Journal of Fictional Medical Imaging
+LID - 10.5555/screenwise.demo.034 [doi]
+OT  - vision transformer
+OT  - deep learning

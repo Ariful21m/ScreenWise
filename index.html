@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScreenWise: private screening for systematic reviews</title>
+<meta name="description" content="Free, private screening tool for systematic reviews. Import PubMed, Scopus, Web of Science, RIS or BibTeX exports, remove duplicates, screen titles and abstracts with relevance ranking, record full-text exclusion reasons and export a PRISMA 2020 flow diagram. Runs entirely in your browser.">
+<meta property="og:title" content="ScreenWise: private screening for systematic reviews">
+<meta property="og:description" content="Deduplicate, screen and report a PRISMA 2020 systematic review in your browser. No account, no upload.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233d6b8e'/%3E%3Cpath d='M8 9h16l-6 8v6l-4 2v-8z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M8 9h16l-6 8v6l-4 2v-8z" fill="#fff"/></svg>
+    <span>ScreenWise</span>
+  </div>
+  <input id="projName" class="proj-name" aria-label="Review name" spellcheck="false">
+  <span id="saveState" class="save-state" aria-live="polite"></span>
+  <div class="top-actions">
+    <button id="btnBackup" class="btn ghost" title="Download the whole review as a .json file">Save backup</button>
+    <label class="btn ghost" title="Open a .json backup">Open backup<input type="file" id="openProject" accept=".json,application/json" hidden></label>
+    <button id="btnNew" class="btn ghost">New review</button>
+    <button id="btnHelp" class="btn ghost" aria-haspopup="dialog">Help</button>
+  </div>
+</header>
+
+<nav class="steps" aria-label="Review stages">
+  <a href="#import" data-stage="import"><b>1</b><span>Import</span><small id="cnt-import"></small></a>
+  <a href="#duplicates" data-stage="duplicates"><b>2</b><span>Duplicates</span><small id="cnt-duplicates"></small></a>
+  <a href="#screen" data-stage="screen"><b>3</b><span>Title &amp; abstract</span><small id="cnt-screen"></small></a>
+  <a href="#fulltext" data-stage="fulltext"><b>4</b><span>Full text</span><small id="cnt-fulltext"></small></a>
+  <a href="#report" data-stage="report"><b>5</b><span>PRISMA &amp; export</span><small id="cnt-report"></small></a>
+</nav>
+
+<main id="main">
+<!-- ============================================================ 1. IMPORT -->
+<section id="stage-import" class="stage" hidden>
+  <div class="grid2">
+    <div class="card">
+      <h2>Import search results</h2>
+      <p class="muted">Export the results of your search from each database and add the files here. ScreenWise reads PubMed (.nbib or MEDLINE .txt), RIS (Scopus, Web of Science, IEEE Xplore, Embase, Zotero, EndNote, Mendeley), BibTeX (.bib) and CSV (Scopus, Web of Science tab-delimited, or any CSV with a Title column).</p>
+      <label id="drop" class="drop">
+        <input type="file" id="fileInput" multiple accept=".ris,.nbib,.txt,.bib,.csv,.tsv">
+        <strong>Drop files here</strong> or <span class="link">choose files</span>
+        <small>Files are read inside your browser. Nothing is uploaded anywhere.</small>
+      </label>
+      <div class="row gap">
+        <button id="btnDemo" class="btn">Try it with demo data</button>
+        <span class="muted small">56 fictional records exported from three databases, with planted duplicates.</span>
+      </div>
+      <details class="howto">
+        <summary>How do I export from each database?</summary>
+        <ul>
+          <li><b>PubMed:</b> run the search, then <i>Send to → Citation manager → Create file</i>. This gives a .nbib file (up to 10,000 records per file).</li>
+          <li><b>Scopus:</b> select all results, then <i>Export → RIS</i> (or CSV). Tick <i>Citation information</i> and <i>Abstract &amp; keywords</i>.</li>
+          <li><b>Web of Science:</b> <i>Export → RIS (other reference software)</i> with <i>Full record</i>, or <i>Tab delimited file</i>.</li>
+          <li><b>IEEE Xplore:</b> select results, <i>Export → Citations</i>, format <i>RIS</i>, include <i>Citation &amp; Abstract</i>.</li>
+          <li><b>Embase, Cochrane, Zotero, Mendeley, EndNote:</b> export as RIS.</li>
+        </ul>
+        <p class="muted small">The database name is guessed from the file. You can correct it in the table below; it is used in the PRISMA diagram.</p>
+      </details>
+      <h3>Imported files</h3>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>Database</th><th>File</th><th>Format</th><th class="num">Records</th><th></th></tr></thead>
+          <tbody id="sourcesBody"></tbody>
+        </table>
+      </div>
+      <p id="importSummary" class="summary"></p>
+    </div>
+
+    <div class="card">
+      <h2>Review protocol</h2>
+      <p class="muted small">Shown beside every record while you screen. Keywords are highlighted and also guide the ranking until you make your first decisions.</p>
+      <label class="field">Your name (reviewer)<input id="fReviewer" autocomplete="name"></label>
+      <label class="field">Review question<textarea id="fQuestion" rows="2"></textarea></label>
+      <label class="field">Inclusion criteria<textarea id="fInclusion" rows="3"></textarea></label>
+      <label class="field">Exclusion criteria<textarea id="fExclusion" rows="3"></textarea></label>
+      <label class="field">Keywords to highlight in green
+        <input id="fIncTerms" placeholder="e.g. vision transformer*, early detection, screening">
+        <small>Separate with commas. Phrases work. Use * for word endings: <code>transform*</code>.</small>
+      </label>
+      <label class="field">Keywords to highlight in red
+        <input id="fExcTerms" placeholder="e.g. review, mice, survival">
+      </label>
+      <label class="field">Full-text exclusion reasons (one per line)<textarea id="fReasons" rows="6"></textarea></label>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 2. DUPLICATES -->
+<section id="stage-duplicates" class="stage" hidden>
+  <div class="card">
+    <h2>Remove duplicates</h2>
+    <p class="muted">The same paper usually appears in several databases. ScreenWise groups records with the same DOI, the same title, or very similar titles in the same or next year, and keeps the most complete copy of each group. Groups found only by title similarity are listed first: check them.</p>
+    <div class="stats" id="dupStats"></div>
+    <div class="row gap wrap">
+      <label class="inline-field">Title similarity threshold
+        <input type="range" id="dupThreshold" min="0.80" max="1" step="0.01">
+        <output id="dupThresholdOut"></output>
+      </label>
+      <span class="muted small">Lower finds more near-duplicates but risks merging different papers. 92% is a safe default.</span>
+    </div>
+    <p id="dupWarn" class="warn" hidden></p>
+  </div>
+  <div id="dupList"></div>
+  <div class="center"><button id="dupMore" class="btn ghost" hidden>Show more groups</button></div>
+</section>
+
+<!-- ============================================================ 3. TITLE / ABSTRACT SCREENING -->
+<section id="stage-screen" class="stage" hidden>
+  <div class="card screen-top">
+    <div class="progress">
+      <div class="bar" aria-hidden="true"><span id="pInc" class="inc"></span><span id="pMay" class="may"></span><span id="pExc" class="exc"></span></div>
+      <p id="pText" class="small"></p>
+    </div>
+    <div class="controls">
+      <label>Show
+        <select id="sFilter">
+          <option value="todo">Not screened</option>
+          <option value="maybe">Maybe</option>
+          <option value="include">Included</option>
+          <option value="exclude">Excluded</option>
+          <option value="all">All records</option>
+        </select>
+      </label>
+      <label>Order
+        <select id="sOrder">
+          <option value="relevance">Most relevant first</option>
+          <option value="import">Import order</option>
+          <option value="random">Shuffled</option>
+        </select>
+      </label>
+      <input id="sSearch" type="search" placeholder="Search titles, abstracts, authors  ( / )" aria-label="Search records">
+    </div>
+  </div>
+  <div class="screen-grid">
+    <div>
+      <article id="recCard" class="card rec" aria-live="polite"></article>
+      <details class="card criteria">
+        <summary>Review question and criteria</summary>
+        <div id="criteriaBox"></div>
+      </details>
+    </div>
+    <aside class="card queue" aria-label="Records in this view">
+      <h3 id="queueTitle"></h3>
+      <ol id="queueList"></ol>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================================================ 4. FULL TEXT -->
+<section id="stage-fulltext" class="stage" hidden>
+  <div class="card">
+    <h2>Full-text assessment</h2>
+    <p class="muted">Records you included at title and abstract stage. Find each full text, then include it or pick the reason for exclusion. Reasons feed the PRISMA diagram. Edit the list of reasons in step 1.</p>
+    <div class="stats" id="ftStats"></div>
+    <p id="ftWarn" class="warn" hidden></p>
+    <div class="row gap wrap">
+      <label>Show
+        <select id="ftFilter">
+          <option value="all">All</option>
+          <option value="todo">Not assessed yet</option>
+          <option value="include">Included</option>
+          <option value="exclude">Excluded</option>
+          <option value="notret">Not retrievable</option>
+        </select>
+      </label>
+      <input id="ftSearch" type="search" placeholder="Search" aria-label="Search full-text records">
+    </div>
+  </div>
+  <div id="ftList"></div>
+</section>
+
+<!-- ============================================================ 5. REPORT -->
+<section id="stage-report" class="stage" hidden>
+  <div id="reportWarn"></div>
+  <div class="card">
+    <div class="row between wrap">
+      <h2>PRISMA 2020 flow diagram</h2>
+      <div class="row gap wrap">
+        <button id="dlSvg" class="btn">Download SVG</button>
+        <button id="dlPng" class="btn">Download PNG</button>
+      </div>
+    </div>
+    <div id="prismaBox" class="prisma"></div>
+    <label class="inline-field">Number of studies, if several included reports describe the same study
+      <input id="fStudies" type="number" min="0" step="1" style="width:7em">
+    </label>
+    <p class="muted small">Template: Page MJ, et al. The PRISMA 2020 statement. BMJ 2021;372:n71. This diagram covers identification via databases and registers.</p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Exports</h2>
+      <div class="export-list">
+        <button class="btn" data-export="included-csv">Included studies (CSV)</button>
+        <button class="btn" data-export="included-ris">Included studies (RIS, for Zotero/EndNote)</button>
+        <button class="btn" data-export="decisions-csv">Every record with all decisions (CSV)</button>
+        <button class="btn" data-export="backup">Whole review backup (JSON)</button>
+        <button class="btn ghost" data-export="blank">Blank copy for a second reviewer (JSON)</button>
+      </div>
+      <p class="muted small">The blank copy keeps the imported records, duplicates and protocol but removes all decisions, so a second reviewer can screen independently.</p>
+    </div>
+    <div class="card">
+      <h2>Agreement with a second reviewer</h2>
+      <p class="muted small">Each reviewer screens in their own browser, starting from the blank copy. Then load the other reviewer's backup here to compute Cohen's kappa on title and abstract decisions and list the conflicts to resolve.</p>
+      <label class="btn">Load the other reviewer's backup<input type="file" id="cmpFile" accept=".json,application/json" hidden></label>
+      <div id="cmpResult"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row between wrap">
+      <h2>Draft methods text</h2>
+      <div class="row gap">
+        <button id="methodsRegen" class="btn ghost">Regenerate</button>
+        <button id="methodsCopy" class="btn">Copy</button>
+      </div>
+    </div>
+    <p class="muted small">Generated from your counts. Edit it so it describes exactly what you did.</p>
+    <textarea id="methodsText" rows="7"></textarea>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  ScreenWise · free and open source (MIT) · <a href="https://github.com/Ariful21m/ScreenWise">source code</a> · your data never leaves this browser
+</footer>
+
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+<dialog id="helpDialog" aria-labelledby="helpTitle">
+  <form method="dialog" class="dialog">
+    <h2 id="helpTitle">How ScreenWise works</h2>
+    <h3>Keyboard shortcuts (title and abstract stage)</h3>
+    <table class="table small">
+      <tr><td><kbd>I</kbd></td><td>Include</td><td><kbd>E</kbd></td><td>Exclude</td></tr>
+      <tr><td><kbd>M</kbd></td><td>Maybe</td><td><kbd>U</kbd></td><td>Undo last decision</td></tr>
+      <tr><td><kbd>→</kbd></td><td>Next record</td><td><kbd>←</kbd></td><td>Previous record</td></tr>
+      <tr><td><kbd>/</kbd></td><td>Search</td><td><kbd>?</kbd></td><td>This help</td></tr>
+    </table>
+    <h3>Where is my data?</h3>
+    <p>Everything stays in this browser. The review is saved automatically in the browser's storage (IndexedDB) on this computer. Clearing site data, or using a private window, deletes it. Click <b>Save backup</b> regularly and keep the .json file with your review documents.</p>
+    <h3>How does "most relevant first" work?</h3>
+    <p>Each title and abstract becomes a TF-IDF vector. After you include and exclude a few records, the remaining ones are scored by similarity to your included records minus similarity to your excluded ones (Rocchio feedback), and the queue re-orders after every decision. Before your first decision, your highlight keywords are used. Ranking only changes the order: it never decides for you.</p>
+    <h3>How are duplicates found?</h3>
+    <p>Same DOI; same normalised title in the same or adjacent year; or titles whose letter-pair (Dice) similarity is above the threshold within the same or next year. The most complete record of each group is kept. You can split wrong groups and choose which copy to keep.</p>
+    <div class="row end"><button class="btn" value="close">Close</button></div>
+  </form>
+</dialog>
+
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
