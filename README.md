@@ -5,6 +5,7 @@
 [![tests](https://github.com/Ariful21m/ScreenWise/actions/workflows/tests.yml/badge.svg)](https://github.com/Ariful21m/ScreenWise/actions/workflows/tests.yml)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012438.svg)](https://doi.org/10.5281/zenodo.25012438)
 
 **Live app:** https://ariful21m.github.io/ScreenWise/  (click *Try it with demo data*)
 
@@ -120,7 +121,9 @@ python -m http.server 8000        # run locally
 
 If ScreenWise helped your review, please cite it (see `CITATION.cff`) and report the version you used:
 
-> Islam, A. (2026). *ScreenWise: private, browser-based screening for systematic reviews* (Version 1.0.0) [Computer software]. https://github.com/Ariful21m/ScreenWise
+> Islam, A. (2026). *ScreenWise: private, browser-based screening for systematic reviews* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25012438
+
+The DOI always resolves to the latest version; each release also has its own DOI on Zenodo.
 
 PRISMA 2020 template: Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. *BMJ* 2021;372:n71.
 

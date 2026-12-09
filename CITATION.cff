@@ -2,13 +2,21 @@ cff-version: 1.2.0
 message: "If you use ScreenWise in a systematic review, please cite it as below."
 title: "ScreenWise: private, browser-based screening for systematic reviews"
 type: software
+abstract: >-
+  ScreenWise is a private, browser-based tool for the screening stage of systematic reviews. It
+  imports PubMed, RIS, BibTeX and CSV exports, groups duplicate records, and presents titles and
+  abstracts one at a time, re-ranking the remaining records by relevance after every decision. It
+  records full-text exclusion reasons, supports dual screening with Cohen's kappa, and exports a
+  PRISMA 2020 flow diagram, the screening decisions and a draft methods paragraph. It needs no account
+  and no server: the review is processed and stored in the reviewer's own browser.
 authors:
   - family-names: Islam
     given-names: Ariful
     affiliation: "International University of Business Agriculture and Technology (IUBAT)"
     orcid: "https://orcid.org/0009-0003-0981-9522"
 version: 1.0.0
-date-released: "2026-12-08"
+date-released: "2026-12-09"
+doi: "10.5281/zenodo.25012438"
 license: MIT
 repository-code: "https://github.com/Ariful21m/ScreenWise"
 url: "https://ariful21m.github.io/ScreenWise/"
